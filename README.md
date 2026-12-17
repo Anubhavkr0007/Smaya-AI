@@ -1,9 +1,9 @@
-# NeuroSpark-AI
+# Smaya-AI
 
 
-NeuroSpark-AI is an open-source AI-powered desktop workspace assistant built using **Java**, **React**, **Vite**, **HTML**, **CSS**, and **JavaScript**. It provides a modern chat interface that enables users to search, browse, and manage files stored on their local computer through an intuitive and responsive user interface.
+Smaya-AI is an open-source AI-powered desktop workspace assistant built using **Java**, **React**, **Vite**, **HTML**, **CSS**, and **JavaScript**. It provides a modern chat interface that enables users to search, browse, and manage files stored on their local computer through an intuitive and responsive user interface.
 
-Unlike cloud-based assistants, NeuroSpark-AI is designed to run entirely on the user's local machine. The application uses a Java backend for file searching and management, while the frontend provides a clean, interactive experience inspired by modern AI chat applications.
+Unlike cloud-based assistants,Smaya-AI is designed to run entirely on the user's local machine. The application uses a Java backend for file searching and management, while the frontend provides a clean, interactive experience inspired by modern AI chat applications.
 
 The primary objective of SMAYA AI is to simplify workspace management by allowing users to quickly locate documents, PDFs, images, videos, and folders from a single interface.
 
